@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Viraj Deshmukh — Software engineering, backend systems and applied AI" width="100%" />
+  <img src="assets/medieval-banner.jpg" alt="Viraj Deshmukh — Software engineering, backend systems and applied AI" width="100%" />
 
   <h3>IT Engineering Student | Java &amp; Backend Development | Applied AI</h3>
 
   <a href="https://www.linkedin.com/in/viraj-deshmukh-005b71328/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/Viraj105/"><img src="https://img.shields.io/badge/LEETCODE-1A1A1A?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode" /></a>
   <a href="https://codeforces.com/profile/viraj107"><img src="https://img.shields.io/badge/CODEFORCES-1F2937?style=for-the-badge&amp;logo=codeforces&amp;logoColor=38BDF8" alt="Codeforces" /></a>
-  <a href="https://github.com/VIRAJ106?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0C4A6E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+  <a href="https://github.com/VIRAJ106?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-795A34?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
 </div>
 
 ## About me
@@ -56,10 +56,10 @@ I'm a third-year Information Technology student interested in building software 
 ## GitHub analytics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=VIRAJ106&amp;theme=github_dark&amp;hide_border=true&amp;title_color=22d3ee&amp;icon_color=22d3ee&amp;show_icons=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIRAJ106&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=22d3ee" alt="Most used languages in public repositories" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=VIRAJ106&amp;theme=github_dark&amp;hide_border=true&amp;title_color=d9b678&amp;icon_color=d9b678&amp;show_icons=true" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIRAJ106&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=d9b678" alt="Most used languages in public repositories" />
   <br />
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=VIRAJ106&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=VIRAJ106&amp;theme=dark&amp;hide_border=true&amp;ring=D9B678&amp;fire=D9B678&amp;currStreakLabel=D9B678" alt="GitHub contribution streak" />
   <br />
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VIRAJ106&amp;theme=github_dark" alt="GitHub activity overview" />
 </div>

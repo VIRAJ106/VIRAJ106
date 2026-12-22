@@ -17,6 +17,15 @@ I'm a third-year Information Technology student interested in building software 
 - **Learning:** Distributed systems, system design, and practical machine learning.
 - **Approach:** Understand the problem, build a working version, test it, and iterate.
 
+## Competitive programming
+
+<div align="center">
+  <a href="https://codeforces.com/profile/viraj107"><img width="49%" src="assets/codeforces-rank.svg" alt="Codeforces Pupil, contest rating 1242" /></a>
+  <a href="https://leetcode.com/u/Viraj105/"><img width="49%" src="assets/leetcode-rank.svg" alt="LeetCode road to Knight, 309 problems solved and 100 days badge" /></a>
+</div>
+
+<sub>Rank and progress snapshot as of December 22, 2026. Click each card for the profile.</sub>
+
 ## Technical toolkit
 
 <div align="center">

@@ -1,0 +1,66 @@
+<div align="center">
+  <img src="assets/banner.svg" alt="Viraj Deshmukh — Software engineering, backend systems and applied AI" width="100%" />
+
+  <h3>IT Engineering Student | Java &amp; Backend Development | Applied AI</h3>
+
+  <a href="https://www.linkedin.com/in/viraj-deshmukh-005b71328/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Viraj105/"><img src="https://img.shields.io/badge/LEETCODE-1A1A1A?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/profile/viraj107"><img src="https://img.shields.io/badge/CODEFORCES-1F2937?style=for-the-badge&amp;logo=codeforces&amp;logoColor=38BDF8" alt="Codeforces" /></a>
+  <a href="https://github.com/VIRAJ106?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0C4A6E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+</div>
+
+## About me
+
+I'm a third-year Information Technology student interested in building software that solves real problems. I enjoy working across backend development and applied AI, from REST APIs and data models to interactive applications. I’m also strengthening my fundamentals through Java, data structures and competitive programming.
+
+- **Building:** Java backend services, full-stack applications and AI-assisted developer tools.
+- **Learning:** Distributed systems, system design, and practical machine learning.
+- **Approach:** Understand the problem, build a working version, test it, and iterate.
+
+## Technical toolkit
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts&amp;theme=dark" alt="Java, Python, C++, JavaScript, TypeScript" />
+
+**Backend, data &amp; web**
+
+<img src="https://skillicons.dev/icons?i=spring,postgres,sqlite,react,nextjs,html,css&amp;theme=dark" alt="Spring Boot, PostgreSQL, SQLite, React, Next.js, HTML, CSS" />
+
+**Tools &amp; workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,idea,vscode&amp;theme=dark" alt="Git, GitHub, Docker, Postman, IntelliJ IDEA, VS Code" />
+
+</div>
+
+## Selected projects
+
+| Project | What it explores | Technologies |
+|:--|:--|:--|
+| [**DayClose**](https://github.com/VIRAJ106/Bussiness-Call-Assistant) | Voice-assisted inventory and stock-hold workflows for small businesses. | Java · Spring Boot · JavaScript |
+| [**AI Web Scanner**](https://github.com/VIRAJ106/Ai-Web-Scanner) | Website accessibility review and AI-assisted fixes, with a review workflow. | Next.js · TypeScript · axe-core |
+| [**Loan Credibility**](https://github.com/VIRAJ106/loan_credibility) | OCR-based financial document extraction and structured transaction models. | Java · Spring Boot · PostgreSQL |
+| [**Fake News Detection**](https://github.com/VIRAJ106/Ai-Based-Fake-News-Detection-) | Chrome extension prototype for checking selected or manually entered claims. | JavaScript · Browser Extensions |
+
+## GitHub analytics
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=VIRAJ106&amp;theme=github_dark&amp;hide_border=true&amp;title_color=22d3ee&amp;icon_color=22d3ee&amp;show_icons=true" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIRAJ106&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=22d3ee" alt="Most used languages in public repositories" />
+  <br />
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=VIRAJ106&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
+  <br />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VIRAJ106&amp;theme=github_dark" alt="GitHub activity overview" />
+</div>
+
+<sub>Statistics and language charts are generated from GitHub activity; language proportions reflect repository code, not proficiency.</sub>
+
+---
+
+<div align="center">
+  <strong>Always learning. Always building.</strong>
+  <br />
+  <a href="https://github.com/VIRAJ106?tab=repositories">Explore my work →</a>
+</div>

@@ -17,7 +17,10 @@
   <a href="https://github.com/VIRAJ106?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-795A34?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
 </div>
 
-## About me
+<h2><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-about.png" />
+  <img src="assets/heading-about.gif" width="100%" alt="About me" />
+</picture></h2>
 
 I'm a third-year Information Technology student interested in building software that solves real problems. I enjoy working across backend development and applied AI, from REST APIs and data models to interactive applications. I’m also strengthening my fundamentals through Java, data structures and competitive programming.
 
@@ -25,7 +28,10 @@ I'm a third-year Information Technology student interested in building software 
 - **Learning:** Distributed systems, system design, and practical machine learning.
 - **Approach:** Understand the problem, build a working version, test it, and iterate.
 
-## Competitive programming
+<h2><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-competition.png" />
+  <img src="assets/heading-competition.gif" width="100%" alt="Competitive programming" />
+</picture></h2>
 
 <div align="center">
   <a href="https://codeforces.com/profile/viraj107"><img width="49%" src="assets/codeforces-rank.svg" alt="Codeforces Pupil, contest rating 1242" /></a>
@@ -34,7 +40,10 @@ I'm a third-year Information Technology student interested in building software 
 
 <sub>Rank and progress snapshot as of December 22, 2026. Click each card for the profile.</sub>
 
-## Technical toolkit
+<h2><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-toolkit.png" />
+  <img src="assets/heading-toolkit.gif" width="100%" alt="Technical toolkit" />
+</picture></h2>
 
 <div align="center">
 
@@ -52,7 +61,10 @@ I'm a third-year Information Technology student interested in building software 
 
 </div>
 
-## Selected projects
+<h2><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-projects.png" />
+  <img src="assets/heading-projects.gif" width="100%" alt="Selected projects" />
+</picture></h2>
 
 | Project | What it explores | Technologies |
 |:--|:--|:--|
@@ -61,7 +73,10 @@ I'm a third-year Information Technology student interested in building software 
 | [**Loan Credibility**](https://github.com/VIRAJ106/loan_credibility) | OCR-based financial document extraction and structured transaction models. | Java · Spring Boot · PostgreSQL |
 | [**Fake News Detection**](https://github.com/VIRAJ106/Ai-Based-Fake-News-Detection-) | Chrome extension prototype for checking selected or manually entered claims. | JavaScript · Browser Extensions |
 
-## GitHub analytics
+<h2><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-analytics.png" />
+  <img src="assets/heading-analytics.gif" width="100%" alt="GitHub analytics" />
+</picture></h2>
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=VIRAJ106&amp;theme=github_dark&amp;hide_border=true&amp;title_color=d9b678&amp;icon_color=d9b678&amp;show_icons=true" alt="GitHub statistics" />

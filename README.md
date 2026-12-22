@@ -1,7 +1,15 @@
 <div align="center">
-  <img src="assets/medieval-banner.jpg" alt="Viraj Deshmukh — Software engineering, backend systems and applied AI" width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/medieval-banner.jpg" />
+    <img src="assets/medieval-motion.gif" alt="Viraj Deshmukh: knight resting among drifting petals; Build, Learn, Conquer" width="100%" />
+  </picture>
 
   <h3>IT Engineering Student | Java &amp; Backend Development | Applied AI</h3>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-focus-still.png" />
+    <img src="assets/motion-focus.gif" alt="Backend engineering, competitive programming and applied AI" width="94%" />
+  </picture>
+  <br /><br />
 
   <a href="https://www.linkedin.com/in/viraj-deshmukh-005b71328/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/Viraj105/"><img src="https://img.shields.io/badge/LEETCODE-1A1A1A?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode" /></a>

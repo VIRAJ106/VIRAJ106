@@ -1,13 +1,13 @@
 <div align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/medieval-banner.jpg" />
-    <img src="assets/medieval-motion-lite.webp" alt="Viraj Deshmukh: knight resting among drifting petals; Build, Learn, Conquer" width="100%" />
+    <img src="assets/medieval-motion-smooth.svg" alt="Viraj Deshmukh: knight resting among drifting petals; Build, Learn, Conquer" width="100%" />
   </picture>
 
   <h3>IT Engineering Student | Java &amp; Backend Development | Applied AI</h3>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion-focus-still.png" />
-    <img src="assets/motion-focus-lite.webp" alt="Backend engineering, competitive programming and applied AI" width="94%" />
+    <img src="assets/motion-focus-smooth.svg" alt="Backend engineering, competitive programming and applied AI" width="94%" />
   </picture>
   <br /><br />
 
@@ -19,7 +19,7 @@
 
 <h2><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-about.png" />
-  <img src="assets/heading-about-lite.webp" width="100%" alt="About me" />
+  <img src="assets/heading-about-smooth.svg" width="100%" alt="About me" />
 </picture></h2>
 
 I'm a third-year Information Technology student interested in building software that solves real problems. I enjoy working across backend development and applied AI, from REST APIs and data models to interactive applications. I’m also strengthening my fundamentals through Java, data structures and competitive programming.
@@ -30,7 +30,7 @@ I'm a third-year Information Technology student interested in building software 
 
 <h2><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-competition.png" />
-  <img src="assets/heading-competition-lite.webp" width="100%" alt="Competitive programming" />
+  <img src="assets/heading-competition-smooth.svg" width="100%" alt="Competitive programming" />
 </picture></h2>
 
 <div align="center">
@@ -42,7 +42,7 @@ I'm a third-year Information Technology student interested in building software 
 
 <h2><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-toolkit.png" />
-  <img src="assets/heading-toolkit-lite.webp" width="100%" alt="Technical toolkit" />
+  <img src="assets/heading-toolkit-smooth.svg" width="100%" alt="Technical toolkit" />
 </picture></h2>
 
 <div align="center">
@@ -63,7 +63,7 @@ I'm a third-year Information Technology student interested in building software 
 
 <h2><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-projects.png" />
-  <img src="assets/heading-projects-lite.webp" width="100%" alt="Selected projects" />
+  <img src="assets/heading-projects-smooth.svg" width="100%" alt="Selected projects" />
 </picture></h2>
 
 | Project | What it explores | Technologies |
@@ -75,7 +75,7 @@ I'm a third-year Information Technology student interested in building software 
 
 <h2><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/heading-analytics.png" />
-  <img src="assets/heading-analytics-lite.webp" width="100%" alt="GitHub analytics" />
+  <img src="assets/heading-analytics-smooth.svg" width="100%" alt="GitHub analytics" />
 </picture></h2>
 
 <div align="center">
